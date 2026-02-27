@@ -8,12 +8,34 @@ basket = []
 
 
 def add_to_basket(item: dict) -> list:
+    """Adds the items to the basket 1 by 1"""
+
     basket.append(item)
     return basket
 
 
 def generate_receipt(basket: list) -> str:
-    return  # return the receipt string
+    """checks each item that is in the basket and will make the 
+    required string output for the receipt"""
+
+    receipt = ""
+    total = 0
+
+    # making sure that if the basket is empty to return before the loop
+    if basket == []:
+        return "Basket is empty"
+
+    for items in basket:
+        if items['price'] > 0:
+            receipt += (f"{items['name']} - £{items['price']:.2f}\n")
+        else:
+            receipt += (f"{items['name']} - Free\n")
+
+        total += items['price']
+
+    receipt += (f"Total: £{total:.2f}")
+
+    return receipt
 
 
 if __name__ == "__main__":
