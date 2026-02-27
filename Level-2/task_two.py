@@ -5,26 +5,46 @@ The only variable you are allowed to use in the global scope is the basket below
 
 basket = []
 
-#####
-#
-# COPY YOUR CODE FROM LEVEL 1 BELOW
-#
-#####
-
 
 def add_to_basket(item: dict) -> list:
-    pass
+    """Adds the items to the basket 1 by 1"""
 
+    basket.append(item)
+    return basket
 
 
 def generate_receipt(basket: list) -> str:
-    pass
+    """checks each item that is in the basket and will make the 
+    required string output for the receipt"""
 
-#####
-#
-# COPY YOUR CODE FROM LEVEL 1 ABOVE
-#
-#####
+    receipt = ""
+    total = 0
+    number_of_dups = 1
+
+    # making sure that if the basket is empty to return before the loop
+    if basket == []:
+        return "Basket is empty"
+
+    for items in basket:
+
+        if (f"{items['name']} x {number_of_dups} - £{(items['price']*number_of_dups):.2f}\n") in receipt:
+            number_of_dups += 1
+            receipt = receipt.replace(
+                (f"{items['name']} x {(number_of_dups - 1)} - £{(items['price']*(number_of_dups - 1)):.2f}\n"),
+                (f"{items['name']} x {number_of_dups} - £{(items['price']*number_of_dups):.2f}\n")
+            )
+        else:
+            number_of_dups = 1
+            if items['price'] > 0:
+                receipt += (f"{items['name']} x {number_of_dups} - £{items['price']:.2f}\n")
+            else:
+                receipt += (f"{items['name']} x {number_of_dups} - Free\n")
+
+        total += items['price']
+
+    receipt += (f"Total: £{total:.2f}")
+
+    return receipt
 
 
 if __name__ == "__main__":
