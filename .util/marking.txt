@@ -4,24 +4,26 @@ rootdir: /home/runner/work/-Assessment-Fundamentals-Week-1/-Assessment-Fundament
 collected 27 items
 
 Level-1/test_one_task.py .............                                   [ 48%]
-Level-2/test_two_task.py FFFFFFF                                         [ 74%]
-Level-3/test_three_task.py FFFFFFF                                       [100%]
+Level-2/test_two_task.py .......                                         [ 74%]
+Level-3/test_three_task.py ...F...                                       [100%]
 
-======================== 14 failed, 13 passed in 0.11s =========================
+========================= 1 failed, 26 passed in 0.10s =========================
 ************* Module task_one
 Level-1/task_one.py:17:21: W0621: Redefining name 'basket' from outer scope (line 7) (redefined-outer-name)
 ************* Module task_two
-Level-2/task_two.py:15:0: C0116: Missing function or method docstring (missing-function-docstring)
-Level-2/task_two.py:15:18: W0613: Unused argument 'item' (unused-argument)
-Level-2/task_two.py:20:0: C0116: Missing function or method docstring (missing-function-docstring)
-Level-2/task_two.py:20:21: W0621: Redefining name 'basket' from outer scope (line 6) (redefined-outer-name)
-Level-2/task_two.py:20:21: W0613: Unused argument 'basket' (unused-argument)
+Level-2/task_two.py:30:0: C0301: Line too long (105/100) (line-too-long)
+Level-2/task_two.py:30:0: C0325: Unnecessary parens after 'if' keyword (superfluous-parens)
+Level-2/task_two.py:33:0: C0301: Line too long (111/100) (line-too-long)
+Level-2/task_two.py:16:21: W0621: Redefining name 'basket' from outer scope (line 6) (redefined-outer-name)
 ************* Module task_three
-Level-3/task_three.py:6:0: C0116: Missing function or method docstring (missing-function-docstring)
-Level-3/task_three.py:6:21: W0621: Redefining name 'receipt_string' from outer scope (line 12) (redefined-outer-name)
-Level-3/task_three.py:6:21: W0613: Unused argument 'receipt_string' (unused-argument)
-Level-3/task_three.py:12:4: C0103: Constant name "receipt_string" doesn't conform to UPPER_CASE naming style (invalid-name)
+Level-3/task_three.py:9:0: C0325: Unnecessary parens after '=' keyword (superfluous-parens)
+Level-3/task_three.py:22:0: C0325: Unnecessary parens after '=' keyword (superfluous-parens)
+Level-3/task_three.py:30:0: C0301: Line too long (129/100) (line-too-long)
+Level-3/task_three.py:7:0: C0116: Missing function or method docstring (missing-function-docstring)
+Level-3/task_three.py:7:21: W0621: Redefining name 'receipt_string' from outer scope (line 36) (redefined-outer-name)
+Level-3/task_three.py:9:23: W1309: Using an f-string that does not have any interpolated variables (f-string-without-interpolation)
+Level-3/task_three.py:36:4: C0103: Constant name "receipt_string" doesn't conform to UPPER_CASE naming style (invalid-name)
 
 ------------------------------------------------------------------
-Your code has been rated at 7.30/10 (previous run: 7.30/10, +0.00)
+Your code has been rated at 8.26/10 (previous run: 8.26/10, +0.00)
 
